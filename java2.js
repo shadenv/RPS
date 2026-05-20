@@ -4,6 +4,7 @@ let computerScore = 0;
 const results = document.getElementById('results');
 const score = document.getElementById('score');
 
+
 function getComputerChoice() {
   const choices = ['rock', 'paper', 'scissors'];
   return choices[Math.floor(Math.random() * 3)];
@@ -32,9 +33,12 @@ function playRound(player, computer) {
   if (humanScore === 5) {
     results.textContent = 'You won the game!';
     disableButtons();
+    console.log(message);
+
   } else if (computerScore === 5) {
     results.textContent = 'Computer won the game!';
     disableButtons();
+    console.log(message);
   }
 }
 
